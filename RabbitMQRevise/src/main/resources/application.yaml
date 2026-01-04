@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: RabbitMQRevise
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: myuser
+    password: mypassword
+
+
+
+rabbitmq:
+  exchange:
+    name: simple_exchange
+  routing:
+    key: simple1_key
